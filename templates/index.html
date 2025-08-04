@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Mobile Price Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Mobile Price Range Predictor</h1>
+        <form method="POST" action="/predict">
+            <input type="number" name="battery_power" placeholder="Battery Power (mAh)" required>
+            <input type="number" name="blue" placeholder="Bluetooth (0 or 1)" required>
+            <input type="number" step="0.1" name="clock_speed" placeholder="Clock Speed (GHz)" required>
+            <input type="number" name="dual_sim" placeholder="Dual SIM (0 or 1)" required>
+            <input type="number" name="fc" placeholder="Front Camera (MP)" required>
+            <input type="number" name="four_g" placeholder="4G (0 or 1)" required>
+            <input type="number" name="int_memory" placeholder="Internal Memory (GB)" required>
+            <input type="number" step="0.1" name="m_dep" placeholder="Mobile Depth (cm)" required>
+            <input type="number" name="mobile_wt" placeholder="Weight (grams)" required>
+            <input type="number" name="n_cores" placeholder="Number of Cores" required>
+            <input type="number" name="pc" placeholder="Primary Camera (MP)" required>
+            <input type="number" name="px_height" placeholder="Pixel Height" required>
+            <input type="number" name="px_width" placeholder="Pixel Width" required>
+            <input type="number" name="ram" placeholder="RAM (MB)" required>
+            <input type="number" name="sc_h" placeholder="Screen Height (cm)" required>
+            <input type="number" name="sc_w" placeholder="Screen Width (cm)" required>
+            <input type="number" name="talk_time" placeholder="Talk Time (hours)" required>
+            <input type="number" name="three_g" placeholder="3G (0 or 1)" required>
+            <input type="number" name="touch_screen" placeholder="Touchscreen (0 or 1)" required>
+            <input type="number" name="wifi" placeholder="WiFi (0 or 1)" required>
+            <button type="submit">Predict Price Range</button>
+        </form>
+
+        {% if result %}
+            <div class="result">{{ result }}</div>
+        {% endif %}
+    </div>
+</body>
+</html>
