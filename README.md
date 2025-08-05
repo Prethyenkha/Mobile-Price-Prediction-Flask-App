@@ -9,17 +9,6 @@ A web application built with Flask that predicts the price of a mobile phone bas
 - Model training and prediction pipeline included.
 - Easily extensible for more features or other regression tasks.
 
-## Table of Contents
-
-- [Demo](#demo)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Project Structure](#project-structure)
-- [Model Training](#model-training)
-- [Contributing](#contributing)
-- [License](#license)
-
-
 ## Installation
 
 1. **Clone the repository**
@@ -86,10 +75,6 @@ Contributions are welcome! Please open an issue or submit a pull request for sug
 4. Push to the branch: `git push origin feature/YourFeature`
 5. Open a pull request.
 
-## License
+## App Preview
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
----
-
-Feel free to customize this README as per your project's requirements!
+<img width="1349" height="626" alt="Screenshot 2025-08-05 143406" src="https://github.com/user-attachments/assets/ea499789-a919-4e07-aa42-b0e7138a5820" />
